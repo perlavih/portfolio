@@ -1,0 +1,331 @@
+:root {
+    --primary-color: #F9B3D4;
+    --secondary-color: #E46EA6;
+    --background-color: #FFFAFC;
+    --text-color: #8F325E;
+    --font-family: Arial, sans-serif;
+    --yellow1: #FFFFB7;
+    --yellow2: #fde161;
+
+    --wave-hue: 200;
+    --wave-color: hsla(var(--wave-hue), 50%, 50%, 30%);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-family);
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+.fotopata {
+    display: block;
+    margin: 0 auto;
+    position: absolute;
+    width: 170px;
+    top: 3%;
+    left: 7%;
+    z-index: 1000;
+    filter: drop-shadow(0 5px 5px rgba(143, 50, 94, 0.35));
+}
+
+.fotopata2 {
+    display: block;
+    margin: 0 auto;
+    position: absolute;
+    width: 170px;
+    top: 3%;
+    right: 7%;
+    z-index: 1000;
+    filter: drop-shadow(0 5px 5px rgba(143, 50, 94, 0.35));
+}
+
+.fotopata3 {
+    display: block;
+    position: absolute;
+    width: 100px;
+    bottom: -40px;
+    right: 25px;
+    z-index: 1000;
+    animation: floating 5s ease-in-out infinite;
+    filter: drop-shadow(0 5px 5px rgba(143, 50, 94, 0.35));
+}
+
+.laço1 {
+    display: block;
+    position: absolute;
+    width: 70px;
+    top: 20%;
+    left: 14px;
+    z-index: 90;
+    filter: drop-shadow(0 5px 5px rgba(143, 50, 94, 0.35));
+}
+
+.laço2 {
+    display: block;
+    position: absolute;
+    width: 70px;
+    top: 20%;
+    right: 14px;
+    z-index: 90;
+    filter: drop-shadow(0 5px 5px rgba(143, 50, 94, 0.35));
+}
+
+@keyframes floating {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+header {
+    border-top: 12px solid var(--primary-color);
+    display: flex;
+    position: relative;
+    background: var(--primary-color);
+    width: 100%;
+    height: 150px;
+    margin-bottom: 20px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+}
+
+
+header::after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    height: 14px;
+    background: radial-gradient(circle at 12px 0, var(--primary-color) 12px, transparent 12.5px) 0 0 / 24px 14px repeat-x;
+    filter: drop-shadow(0 2px 0 var(--secondary-color));
+}
+
+
+.header-content {
+    height: 100%;
+    width: 60%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.title {
+    font-size: clamp(0.75rem, 1.5vw, 1.25rem);
+    font-weight: bold;
+    color: var(--text-color);
+    text-shadow: 2px 2px 0 var(--secondary-color);
+    line-height: normal;
+    text-align: left;
+    margin-right: auto;
+}
+
+.socials {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 8px;
+}
+
+.social {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    padding: 0;
+    border: 4px solid #000;
+    border-radius: 0;
+    background: var(--yellow2);
+    box-shadow: inset -3px -3px 0 rgba(0, 0, 0, 0.35), inset 3px 3px 0 rgba(255, 255, 255, 0.3);
+    color: #000;
+    text-decoration: none;
+    transition: filter 0.1s ease, transform 0.1s ease;
+}
+
+.social svg {
+    width: 24px;
+    height: 24px;
+    fill: currentColor;
+}
+
+.social:hover {
+    filter: brightness(1.1);
+}
+
+.social:active {
+    box-shadow: inset 3px 3px 0 rgba(0, 0, 0, 0.35), inset -3px -3px 0 rgba(255, 255, 255, 0.2);
+    transform: translate(2px, 2px);
+}
+
+.social:focus-visible {
+    outline: 2px solid var(--text-color);
+    outline-offset: 3px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    width: 30%;
+    margin: 0 auto;
+    gap: 20px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+.button {
+   display: inline-block;
+  padding: 12px 40px;
+  border: 4px solid #000000;
+  border-radius: 0;
+  background: var(--yellow2);
+  cursor: pointer;
+  box-shadow: inset -4px -4px 0 rgba(0, 0, 0, 0.35), inset 4px 4px 0 rgba(255, 255, 255, 0.3);
+  transition: filter 0.1s ease;
+}
+
+.button p {
+    color:rgb(0, 0, 0);
+    font-family: "Courier New", monospace;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase; 
+    user-select: none; 
+}
+
+.button:hover {
+  filter: brightness(1.1);
+}
+.button:active {
+  box-shadow: inset 4px 4px 0 rgba(0, 0, 0, 0.35), inset -4px -4px 0 rgba(255, 255, 255, 0.2);
+  transform: translate(2px, 2px);
+}
+.button:focus-visible {
+  outline: 2px solid var(--text-color);
+  outline-offset: 3px;
+}
+
+main {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: auto;
+    width: 60%;
+    box-sizing: border-box;
+    background: var(--primary-color);
+    border: 7px solid var(--secondary-color);
+    border-style: double;
+    border-radius: 30px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.content { 
+    width:100%;
+    height:100%;
+    overflow-y:auto;
+    color: var(--text-color);
+}
+
+
+.frame {
+  position: relative;
+  border: 0;
+  background: transparent;
+  width: 100%;
+  height: 15vw;
+  min-height: 140px;
+  overflow: hidden;
+}
+
+.bottom {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 25%;
+  background: var(--wave-color);
+  animation: rises 5s ease-in-out alternate-reverse infinite;
+}
+
+.wave,
+.wave::before,
+.wave::after {
+  position: absolute;
+  height: 175%;
+  width: 200%;
+  background-color: var(--wave-color);
+  border-radius: 50% 50% 50% 50% / 100% 100% 0% 0%;
+  /* border-top: solid .1em var(--frame-color); */
+}
+
+.wave {
+  top: -75%;
+  animation-name: slide;
+  animation-timing-function: cubic-bezier(0.55, 0.5, 0.45, 0.5);
+  animation-iteration-count: infinite;
+  transform: translateX(-150%);
+}
+
+.wave::before,
+.wave::after {
+  content: "";
+}
+
+.wave::before {
+  left: -200%;
+}
+
+.wave::after {
+  right: -200%;
+}
+
+.wave:nth-child(1) {
+  animation-duration: 30s;
+}
+
+.wave:nth-child(2) {
+  animation-delay: 2s;
+  animation-duration: 10s;
+}
+
+.wave:nth-child(3) {
+  animation-duration: 10s;
+}
+
+@keyframes rises {
+  100% {
+    height: 30%;
+  }
+}
+
+@keyframes slide {
+  0% {
+    transform: translateX(-150%);
+  }
+
+  100% {
+    transform: translateX(150%);
+  }
+}
