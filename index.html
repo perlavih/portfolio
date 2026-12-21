@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
     <title>Portfólio</title>
 </head>
 <body>
@@ -15,8 +16,7 @@
     <header>
         <div class="header-content">
             <div class="title">
-                <h1>Patinha's</h1>
-                <h2>Portifólio</h2>
+                <h1>Patinha's</h1> <h2>PORTIFOLIO</h2>
             </div>
             <div class="socials">
                 <a class="social" href="#" aria-label="YouTube">
@@ -33,28 +33,69 @@
     </header>
 
     <div class="buttons" ontouchstart="">
-        <div class="button">
+        <button class="button" type="button" data-filter="desenhos" aria-pressed="true">
             <p>Desenhos</p>
-        </div>
-        <div class="button">
+        </button>
+        <button class="button" type="button" data-filter="dublagens" aria-pressed="false">
             <p>Dublagens</p>
-        </div>
+        </button>
     </div>
 
     <main>
-        <article class="content">
-        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi fringilla urna vitae massa egestas tincidunt. Nunc vel felis velit. Aliquam varius mauris vel elit consectetur, ut varius nisi dapibus. Etiam at nibh eu nulla fermentum tristique. Mauris ultricies nisi quis odio molestie tempor. Duis a dolor risus. Pellentesque sed quam vel dolor euismod bibendum quis sed augue. Vivamus urna tellus, iaculis a luctus a, dapibus quis nisl. In eget enim ultricies, accumsan tortor vitae, facilisis libero. Donec massa leo, porta sit amet nisl nec, semper ullamcorper elit. Aenean luctus vel purus ut scelerisque. Suspendisse commodo luctus tortor. Fusce mi mi, varius in iaculis non, eleifend et nunc. Phasellus facilisis nibh sodales felis ultrices, sit amet consequat tortor dapibus. Curabitur quis nulla sed est efficitur malesuada. Aliquam facilisis ultricies felis, fermentum consectetur leo mattis sit amet.
-        </article>
+        <section class="content" data-filter="desenhos">
+
+            <div class="year">
+                <div class="year-bow"><img src="assets/pearlbows.gif" alt=""></div>
+                <span class="year-h1"><h1>2026</h1></span>
+                <div class="year-bow"><img src="assets/pearlbows.gif" alt=""></div>
+            </div>   
+
+            <div class="arts">
+                <img src="artes/Ilustracao34.png" alt="">
+                <img src="artes/Ilustracao52.png" alt="">
+                <img src="artes/IMG_1030.jpg" alt="">
+                <img src="artes/IMG_1032.jpg" alt="">
+                <img src="artes/rn_image_picker_lib_temp_43afe346-d982-453f-b485-b57c0569df22.jpg" alt="">
+            </div>
+
+        </section>
+
+        <section class="content" data-filter="dublagens">
+
+            <div class="year">
+                <div class="year-bow"><img src="assets/pearlbows.gif" alt=""></div>
+                <span class="year-h1"><h1>2025</h1></span>
+                <div class="year-bow"><img src="assets/pearlbows.gif" alt=""></div>
+            </div>   
+
+            <div class="arts">
+                <video src="dublagens/Frank 3NA.mp4"></video>
+                <video src="dublagens/maluco dos sino 3NA.mp4"></video>
+                <video src="dublagens/Shaman 3NA.mp4"></video>
+            </div>
+        </section>
+
+        <div class="lightbox gallery-lightbox" role="dialog" aria-modal="true" aria-label="Prévia da imagem">
+          <button class="close" type="button" aria-label="Close preview">&times;</button>
+          <button class="prev" type="button" aria-label="Previous image">&#8249;</button>
+          <figure class="lightbox-content">
+            <img src="" alt="lightbox image" />
+            <video controls playsinline hidden></video>
+            <figcaption class="lightbox-description" hidden></figcaption>
+          </figure>
+          <button class="next" type="button" aria-label="Next image">&#8250;</button>
+        </div>
     </main>
 
-    <img src="assets/rubberduck.png" alt="patinho" class="fotopata3">
+    <footer>
+        <p>© 2026 Feito por <a href="https://perlavih.neocities.org" target="_blank" rel="noopener noreferrer">Perlavih</a> · Todos os direitos reservados.</p>
 
-    <div class="frame">
-        <div class="bottom">
-            <div class="wave"></div>
-            <div class="wave"></div>
-            <div class="wave"></div>
-        </div>
-    </div>
+        <p class="mobile">© 2026 Feito por <a href="https://perlavih.neocities.org" target="_blank" rel="noopener noreferrer">Perlavih</a></p>
+        <p class="mobile">Todos os direitos reservados.</p>
+
+        <img src="assets/rubberduck.png" alt="patinho" class="fotopata3">
+    </footer>
+
+    
 </body>
 </html>
